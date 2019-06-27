@@ -4,5 +4,5 @@
 * the first fiend fights
 * the second fiend fights with WarMech
 
-2 instances of both CRACK and TOXIC are also removed from the "random encounters" pool
+For balance reasons, two instances of both CRACK and TOXIC have been removed from the "random encounters" pool.
     
